@@ -1,0 +1,31 @@
+
+CREATE TABLE samya_Book (
+    ISBN VARCHAR(20) PRIMARY KEY,
+    title VARCHAR(100),
+    publisher VARCHAR(100),
+    edition INT,
+    price FLOAT
+);
+
+
+CREATE TABLE samya_Member (
+    member_id INT PRIMARY KEY,
+    name VARCHAR(100),
+    phone VARCHAR(15),
+    address VARCHAR(20)
+);
+
+CREATE TABLE samya_Staff (
+    staff_id INT PRIMARY KEY,
+    name VARCHAR(100),
+    address VARCHAR(100),
+    phoneno int(20)
+    emailVARCHAR(100)
+);
+
+CREATE TABLE samya_Loan (
+    loan_id INT PRIMARY KEY,
+   loan_id INT,
+   loan_id VARCHAR
+);
+

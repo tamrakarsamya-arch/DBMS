@@ -1,0 +1,42 @@
+
+CREATE TABLE samya_Customer (
+    customer_id INT PRIMARY KEY,
+    name VARCHAR(100),
+    email VARCHAR(100),
+    phone VARCHAR(100) 
+    address VARCHAR(100)
+);
+
+CREATE TABLE samya_Seller (
+    seller_id INT PRIMARY KEY,
+    seller_name VARCHAR(100),
+    email VARCHAR(100),
+    contact VARCHAR(100),
+    address VARCHAR(100)
+);
+
+CREATE TABLE samya_Category (
+    category_id INT PRIMARY KEY,
+    category_name VARCHAR(100)
+);
+
+CREATE TABLE samya_Product (
+    product_id INT PRIMARY KEY,
+    product_name VARCHAR(100),
+    price FLOAT,
+    seller_id INT,
+);
+
+CREATE TABLE samya_Order (
+    order_id INT PRIMARY KEY,
+    order_date DATE
+);
+
+
+
+CREATE TABLE samya_Payment (
+    payment_id INT PRIMARY KEY,
+    order_id INT,
+    amount FLOAT,
+    FOREIGN KEY (order_id) REFERENCES samya_Order(order_id)
+);

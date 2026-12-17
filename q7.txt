@@ -1,0 +1,39 @@
+
+CREATE TABLE samya_Branch (
+    branch_id INT PRIMARY KEY,
+    branch_name VARCHAR(100),
+    location VARCHAR(100),
+    phone INT,
+    email VARCHAR(50)
+);
+
+CREATE TABLE samya_Customer (
+    customer_id INT PRIMARY KEY,
+    customer_name VARCHAR(100),
+    phone VARCHAR(15)
+);
+
+CREATE TABLE samya_Account (
+    account_id INT PRIMARY KEY,
+    customer_id INT,
+    balance FLOAT,
+    
+);
+
+CREATE TABLE samya_Employee (
+    employee_id INT PRIMARY KEY,
+    employee_name VARCHAR(100),
+    
+);
+
+CREATE TABLE samya_Loan (
+    loan_id INT PRIMARY KEY,
+    amount FLOAT,
+    interest_rate FLOAT,
+);
+
+CREATE TABLE samya_card (
+    card_id INT PRIMARY KEY,
+    amount FLOAT,
+    expiry_date DATE,
+);

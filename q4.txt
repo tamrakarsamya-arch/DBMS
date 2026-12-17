@@ -1,0 +1,33 @@
+
+CREATE TABLE samya_Faculty (
+    faculty_id INT PRIMARY KEY,
+    faculty_name VARCHAR(100)
+);
+
+CREATE TABLE samya_Department (
+    department_id INT PRIMARY KEY,
+    department_name VARCHAR(100)
+);
+
+CREATE TABLE samya_Student (
+    student_id INT PRIMARY KEY,
+    student_name VARCHAR(100),
+    department_id INT,
+    FOREIGN KEY (department_id) REFERENCES samya_Department(department_id)
+);
+
+CREATE TABLE samya_Teacher (
+    teacher_id INT PRIMARY KEY,
+    teacher_name VARCHAR(100),
+    department_id INT,
+    FOREIGN KEY (department_id) REFERENCES samya_Department(department_id)
+);
+
+CREATE TABLE samya_Course (
+    course_id INT PRIMARY KEY,
+    course_name VARCHAR(100),
+    department_id INT,
+    teacher_id INT,
+    
+);
+

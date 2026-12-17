@@ -1,0 +1,41 @@
+
+CREATE TABLE samya_Customer (
+    customer_id INT PRIMARY KEY,
+    customer_name VARCHAR(100),
+    phone VARCHAR(15),
+    email VARCHAR(15),
+    address VARCHAR(15)
+);
+
+CREATE TABLE samya_Restaurant (
+    restaurant_id INT PRIMARY KEY,
+    restaurant_name VARCHAR(100),
+    address VARCHAR(100)
+);
+
+CREATE TABLE samya_MenuItem (
+    item_id INT PRIMARY KEY,
+    item_name VARCHAR(100),
+    price FLOAT,
+);
+
+CREATE TABLE samya_Rider (
+    rider_id INT PRIMARY KEY,
+    rider_name VARCHAR(100),
+    phone VARCHAR(15)
+);
+
+CREATE TABLE samya_Order (
+   delivered VARCHAR(15),
+   notdelivered VARCHAR(15)
+);
+
+CREATE TABLE samya_System (
+    raiting_id INT PRIMARY KEY,
+    stars INT,
+    coupon_id INT,
+    code VARCHAR(15),
+   
+);
+
+  

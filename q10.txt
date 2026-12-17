@@ -1,0 +1,53 @@
+
+CREATE TABLE samya_Student (
+    student_id INT PRIMARY KEY,
+    student_name VARCHAR(100),
+    age INT,
+    phone INT,
+    email VARCHAR(15)
+);
+
+CREATE TABLE samya_Teacher (
+    teacher_id INT PRIMARY KEY,
+    teacher_name VARCHAR(100),
+    phone INT,
+    email VARCHAR(15)
+);
+
+CREATE TABLE samya_Class (
+    class_id INT PRIMARY KEY,
+    class_name VARCHAR(50),
+    teacher_id INT,
+);
+
+CREATE TABLE samya_Section (
+    section_id INT PRIMARY KEY,
+    section_name VARCHAR(50),
+    class_id INT,
+);
+
+CREATE TABLE samya_Subject (
+    subject_id INT PRIMARY KEY,
+    subject_name VARCHAR(100),
+    
+);
+
+CREATE TABLE samya_Enrollment (
+    enrollment_id INT PRIMARY KEY,
+    student_id INT,
+    section_id INT,
+   
+);
+
+CREATE TABLE samya_Parent (
+    parent_id INT PRIMARY KEY,
+    parent_name VARCHAR(100),
+    student_id INT,
+    phone VARCHAR(15),
+);
+
+CREATE TABLE samya_Fee (
+    fee_id INT PRIMARY KEY,
+    student_id INT,
+    amount FLOAT,
+);

@@ -1,0 +1,40 @@
+
+CREATE TABLE samya_Department_SPECIALIST(
+    department_id INT PRIMARY KEY,
+    department_name VARCHAR(100)
+);
+
+CREATE TABLE samya_Doctor (
+    doctor_id INT PRIMARY KEY,
+    doctor_name VARCHAR(100),
+    specialization VARCHAR(100),
+    department_id INT,
+    FOREIGN KEY (department_id) REFERENCES samya_Department(department_id)
+);
+
+CREATE TABLE samya_Patient (
+    patient_id INT PRIMARY KEY,
+    patient_name VARCHAR(100),
+    age INT,
+    phone VARCHAR(15)
+);
+
+CREATE TABLE samya_Nurse (
+    nurse_id INT PRIMARY KEY,
+    nurse_name VARCHAR(100)
+);
+
+CREATE TABLE samya_Room (
+    room_id INT PRIMARY KEY,
+    room_number VARCHAR(20),
+    ward VARCHAR(50)
+);
+
+CREATE TABLE samya_HOSPITAL (
+    hospital_id INT PRIMARY KEY,
+    bill VARCHAR(20),
+    department VARCHAR(50),
+    medicine VARCHAR(50)
+);
+
+
